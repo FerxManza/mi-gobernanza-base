@@ -1,0 +1,17 @@
+{
+  "name": "mi-gobernanza-base",
+  "displayName": "Mi Gobernanza Base",
+  "version": "1.0.0",
+  "description": "Reglas transversales de interacción (tono socrático anti-sycophancy, cero conjeturas, aprobación antes de editar código, RTK y gobernanza de tiers de modelos) y skill de debate previo discuss.",
+  "author": {
+    "name": "Fernando Román Aguilera",
+    "url": "https://github.com/FerxManza"
+  },
+  "homepage": "https://github.com/FerxManza/mi-gobernanza-base",
+  "repository": "https://github.com/FerxManza/mi-gobernanza-base",
+  "suggestedPrompts": [
+    "Quiero debatir una idea antes de especificarla o tocar código",
+    "Analiza pros, contras y alternativas de este diseño técnico",
+    "Revisa si hay ambigüedades en esta petición antes de proponer un plan"
+  ]
+}
